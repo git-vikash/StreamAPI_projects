@@ -15,6 +15,5 @@ public class Project {
     private String client;
     private String buLeadName;
 
-   /* public Project(String p001, String projectAlpha, String clientA, String alice) {
-    }*/
+
 }
