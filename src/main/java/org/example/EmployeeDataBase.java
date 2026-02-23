@@ -21,7 +21,9 @@ public class EmployeeDataBase {
         Employee employee4 = new Employee("emp4",4,"Marketing",70000,"F",List.of(project7,project8));
         Employee employee5 = new Employee("emp5",5,"Sales",72000,"M",List.of(project10));
         Employee employee6 = new Employee("emp6",6,"IT",78000,"F",List.of(project4,project5,project9));
-        return List.of(employee1,employee2,employee3,employee4,employee5,employee6);
+        Employee employee7 = new Employee("emp7",7,"Sales",72000,"M",List.of(project10));
+        Employee employee8 = new Employee("emp8",8,"IT",78000,"F",List.of(project4,project5,project9));
+        return List.of(employee1,employee2,employee3,employee4,employee5,employee6,employee7,employee8);
 
 
     }
